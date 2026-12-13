@@ -123,7 +123,7 @@ Application-wide settings:
 
 Vehicle mounting settings remain part of each vehicle profile.  It is crutial that you get the 3 mount, orientation, and screen setting right in the Vehicle section and mount the phone in that orientation.
 Mount in a SOLID position for best results. If the phone is bouncing its not going to be valid data. Recommendation is to lay the phone flat in the console of the NC 
-on top the cup holder and wedge it back so it can't move at all, for best readings. This would be Mount:Console, Orientation:Vertical, Screen:Facing upward.
+on top the cup holder area with the cover door full backward and wedge phone so it can't move at all, for best readings. This position would be Mount:Console, Orientation:Vertical, Screen:Facing upward.
 ---
 
 # Sensor Recording
