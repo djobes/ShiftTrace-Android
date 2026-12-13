@@ -7,12 +7,11 @@ There is NO WARRANTY of any kind.  Use at your own risk!
 
 
 # ShiftTrace-Android
-Android apk for tracing transmissin shift data, specificly the MX-5 NC currently
+Android apk for tracing transmissin shift data, specificly the MX-5 NC currently (record the gear shift is specific to NC currently).
 Requiremenst: Android 12 and up. Supports WiCAN Pro Wifi, and several bluetooth adaptors(OBDLink, Veepack).
 Bluetooth is slow and not the best source for data in ms.
 
 Install:  Search the net for sideload android apk.  In general it will self install if you click on it, once its on the phone, if the phone security allows.
-
 
 ## Platform
 - Android 10 and newer
@@ -21,7 +20,6 @@ Install:  Search the net for sideload android apk.  In general it will self inst
 - Material 3
 
 ## Application Overview
-
 ShiftTrace is designed to record vehicle motion and GPS data
 using the sensors built into an Android phone along with
 CAN data.  RPM, Speed, Gear#.
