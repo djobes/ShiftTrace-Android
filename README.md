@@ -1,3 +1,7 @@
+This code is beta and is not to be used by anyone for resale or trade.
+There is NO WARRANTY of any kind.  Use at your own risk!
+
+
 # ShiftTrace-Android
 Android apk for tracing transmissin shift data, specificly the MX-5 NC currently
 
