@@ -31,14 +31,13 @@ CAN data.  RPM, Speed, Gear#.
 
 The long-term objective is to measure:
 - Automatic transmission shift interruption time.
-- Manual transmission shift interruption time.
+- Manual transmission shift interruption time(Not currenty supported).
 - Shift harshness.
 - Acceleration changes during gear changes.
 - Vehicle acceleration performance.
 
 All recordings are stored locally on the phone as csv file.
-CSV sessions are then exportable.
-
+CSV sessions are then exportable for review later. See ShiftTrace_Analizer
 
 # Application Navigation
 
@@ -55,9 +54,9 @@ The LIVE screen provides:
 - Linear acceleration.
 - Gyroscope readings.
 - Recording controls.
-- CSV export.
+- CSV export(on History screen).
 
-Shift interruption and harshness calculations are
+Shift interruption and harshness calculations
 
 ## 2. CARS
 
