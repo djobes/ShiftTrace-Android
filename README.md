@@ -1,6 +1,8 @@
 This code is beta and is not to be used by anyone for resale or trade.
 There is NO WARRANTY of any kind.  Use at your own risk!
 There are a few versions posted, use the latest for the most features.
+NOTE: This app requires a CAN msg to identify the ACTIVE GEAR.  Your car may or may not support this. 
+The app uses the MX-5 NC AT as a default setting that can be updated with custom setting for any car that supports Active Gear.
 
 ![Alt text description](ShiftTracev2.jpg) ![Alt text description](Screen_G's.png)
 
@@ -77,7 +79,7 @@ Vehicle information:
 
 Transmission types:
 - AT - Automatic transmission.
-- MT - Manual transmission.
+- MT - Manual transmission. Note: MT have no support for CAN Gear Changes(future plans).
 
 Mounting locations:
 - Windshield.
