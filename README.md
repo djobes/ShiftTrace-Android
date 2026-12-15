@@ -11,7 +11,8 @@ The app uses the MX-5 NC AT as a default setting that can be updated with custom
 
 # ShiftTrace-Android
 Android apk for tracing transmissin shift data, settings default to the MX-5 NC currently (settings to record the gear shift is specific to each car model).
-Provisions to add different cars is there, you just need to know if your car supports CAN Active Gear details. See Active_Gear documents.
+Provisions to add different cars is there, you just need to know if your car supports CAN Active Gear details and what they are. See Active_Gear documents.
+
 Requiremenst: Android 12 and up. Supports WiCAN Pro Wifi, and several bluetooth adaptors(OBDLink, Veepack).
 Bluetooth is slow and not the best source for data in ms.
 
