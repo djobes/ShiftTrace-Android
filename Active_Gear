@@ -1,0 +1,24 @@
+This app uses CAN information to identify the Active Gear of the car.
+This is not to be confused with the Requested Gear, which is a message that is requesting a gear change, not the actual gear the car is in.
+
+To get this information there are two methods:
+
+Method One:
+Method one is to read a msg that is always being broadcasted on the CAN.
+The Mazda MX-5 NC uses this method.  A message 231 XX XX XX XX XX XX XX XX is read.  This is considered a 8 Byte msg (8 XX's) and the last Byte is considered Byte 7 because it startes with Byte 0.
+The last Byte(or Byte 7) in this case tell which gear the MX-5 NC is in.  A 01 at Byte 7 represents 1st gear a 02 2nd gear through 06 which is 6th gear.
+In the app, under settings, CAN Database, You would create an entry for your car type such as MX-5 NC. Under this car you would select Broadcast(not Request), the CAN ID is 231,
+the Gear Byte in this case is 7 (Byte 7), for Byte map(leaving it blank works) as the Gear is = to the Byte value. For the Blootooth protocol a 6 should work. SAVE.
+From the main Can Database screen you will see a line under the Car Name that is a abreviated format of what its doing. For the MX-5 NC it shows gear 0x231 byte 7, map direct
+
+Method Two:
+Method two is required when there is not a broadcast message, and the app needs to Request a message that contains the Active Gear information.
+In this example, I will use a Audi Q5(2024 Q5 to be exact). 
+You would select New, Name: Audi Q5, select Request, Request ID is 7E1, Request Bytes: 03 22 10 2F, Padding: 00, Reply 7E9, Reply: 62 10 2F, Ms: 50, Gear Byte: 4, MAP: blank for map direct,
+Bluetooth: 6. SAVE   On the CAN Database screen under Audi Q5, the detail is request 0x7e1, to reply 0x7E9 byte 4, map direct.
+What this is doing is sending a message to 7E1 and looking for the Reply from 7E9, reading the 4th byte for the Active Gear.
+
+What do you do if you don't know your settings for your car?  Post a msg in Issues, mark it as a request and hope someone else can provide an answer.
+You may try and search the net to see if someone has identified the Active Gear details for your model.  
+
+As models get identified a list can be compiled.
